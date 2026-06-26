@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Local assistant/workspace metadata
+.agents/
+.codex/
+
+# Keep folders visible
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!outputs/reports/.gitkeep

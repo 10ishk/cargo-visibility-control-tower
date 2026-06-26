@@ -1,0 +1,107 @@
+{
+  "summary": {
+    "generated_at_utc": "2026-06-26T06:34:50+00:00",
+    "total_shipments": 2000,
+    "delivered_shipments": 1440,
+    "in_transit_shipments": 240,
+    "delayed_shipments": 160,
+    "failed_deliveries": 80,
+    "return_rate_pct": 3.0,
+    "sla_breach_pct": 37.5,
+    "otif_pct": 69.93,
+    "avg_delivery_days": 5.36,
+    "avg_delay_hours": 21.71,
+    "total_revenue": 647249.99,
+    "revenue_at_risk": 59741.51,
+    "exception_rate_pct": 41.4,
+    "first_attempt_delivery_pct": 86.04,
+    "route_delay_rate_pct": 8.0,
+    "avg_last_scan_aging_hours": 4877.05,
+    "high_risk_shipments": 828
+  },
+  "status_summary": [
+    {
+      "current_status": "Delivered",
+      "shipment_count": 1440
+    },
+    {
+      "current_status": "In Transit",
+      "shipment_count": 240
+    },
+    {
+      "current_status": "Delayed",
+      "shipment_count": 160
+    },
+    {
+      "current_status": "Failed Delivery",
+      "shipment_count": 80
+    },
+    {
+      "current_status": "Returned",
+      "shipment_count": 60
+    },
+    {
+      "current_status": "Cancelled",
+      "shipment_count": 20
+    }
+  ],
+  "top_delay_reasons": [
+    {
+      "delay_reason": "Hub Congestion",
+      "shipment_count": 209,
+      "revenue_at_risk": 15970.54
+    },
+    {
+      "delay_reason": "Address Issue",
+      "shipment_count": 118,
+      "revenue_at_risk": 8025.67
+    },
+    {
+      "delay_reason": "Customer Unavailable",
+      "shipment_count": 103,
+      "revenue_at_risk": 7046.48
+    },
+    {
+      "delay_reason": "Weather",
+      "shipment_count": 101,
+      "revenue_at_risk": 7226.43
+    },
+    {
+      "delay_reason": "Customs Delay",
+      "shipment_count": 83,
+      "revenue_at_risk": 6352.65
+    }
+  ],
+  "top_risk_customers": [
+    {
+      "customer_id": "CUST00062",
+      "customer_segment": "Government",
+      "total_shipments": 7,
+      "revenue_at_risk": 1876.84
+    },
+    {
+      "customer_id": "CUST00359",
+      "customer_segment": "Retail",
+      "total_shipments": 7,
+      "revenue_at_risk": 1857.42
+    },
+    {
+      "customer_id": "CUST00169",
+      "customer_segment": "E-commerce",
+      "total_shipments": 4,
+      "revenue_at_risk": 1732.45
+    },
+    {
+      "customer_id": "CUST00191",
+      "customer_segment": "Enterprise",
+      "total_shipments": 6,
+      "revenue_at_risk": 1630.77
+    },
+    {
+      "customer_id": "CUST00256",
+      "customer_segment": "Enterprise",
+      "total_shipments": 4,
+      "revenue_at_risk": 1240.94
+    }
+  ]
+}
